@@ -8,5 +8,5 @@ The command line is very useful when performing any request for information, suc
 
 **How do we create and edit files in GNU/Linux?**
 
-touch _<filename>_ can be used to create a file.
+touch _filename_ can be used to create a file.
 various text editors such as vi can be used to edit files created this way.
