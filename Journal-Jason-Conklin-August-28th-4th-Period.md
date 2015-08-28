@@ -8,4 +8,5 @@ Combining Linux commands is simply a way to condense multiple instructions into 
 
 **Predict:
 What is the philosophy for Linux and what implications does this have for programming?**
+
 The philosophy of Linux is open source. Most distributions of Linux are freely available and are kept up to date by communities of developers. This promotes an environment of tinkering and collaboration, which can teach us valuable lessons when programming.
