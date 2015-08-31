@@ -11,5 +11,6 @@ Hazing or bullying can happen in CS and other computer related fields when exper
 The Dunning-Kruger effect can be described as follows:
 Either
 * an inexperienced programmer believes that they are more skilled than they actually are,
+
 **OR**
 * an adept programmer believes that they are not as skilled as they actually are
