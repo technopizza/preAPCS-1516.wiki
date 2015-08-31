@@ -14,3 +14,5 @@ Either
 
 **OR**
 * an adept programmer believes that they are not as skilled as they actually are
+
+this can lead to problems when a programmer is either too confident or not confident enough in their own ability/work.
