@@ -4,7 +4,7 @@ Hazing is the act of using peer pressure to influence an individual to perform h
 
 **Does hazing or bullying happen in CS? When? Why?**
 
-Hazing or bullying can happen in CS and other computer related fields when experienced programers (31337 haxor ninjas) become contemptful of new/inexperienced programmers (n00bs) for various reasons.
+Hazing or bullying can happen in CS and other computer related fields when experienced programers (31337 haxor ninjas) become contemptful of new/inexperienced programmers (n00bs) for various reasons, such as superiority, the n00bs inexperience, if the n00b is confident, or if the n00b is meddling with things they don't understand (script kiddies).
 
 **What is the Dunning-Kruger effect and how does it negatively impact CS?**
 
